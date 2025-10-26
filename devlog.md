@@ -175,3 +175,18 @@ This is now the central dev priority going forward.
 - implemented a layer based system for world creation
 - Created separate layer binary files
 - implemented png based sprite/tile loading and using mask for collision detection and integrate it with the binary data loading
+
+
+
+## 2025-10-26 — New Utility Tool: TMX Loader & Renderer
+
+- Added a lightweight `tiled_to_aether.py` script to the repository root.  
+- The script uses **pytmx** to load a TMX file (`level25.tmx`) and prints a concise header (size, layers, objects, etc.).  
+- When **pygame** is available it launches a fixed‑size window (default 1024×768) that:
+  * Renders the entire map to an off‑screen surface,
+  * Scales the surface to fit the window **without stretching**,
+  * Anchors the map to the **bottom‑left** corner, mimicking a classic tile‑map view.
+- Fixed an indentation bug in `main()` that previously caused a runtime error on import.  
+- This tool is useful for quick visual debugging of TMX assets and for verifying that the map loads correctly before integration into the aether framework.
+
+Note: Instead of creating a all new tool to integrate with our library, there exists Tiled which already serves the same exact purpose, so instead we will integrate Tiled output files into our workflow to load .tmx files into pygame and use those maps.

@@ -29,17 +29,20 @@
 - ✅ **Character**: Wrapper class for easy player entity creation
 - ✅ **Tuning**: Coyote time, jump buffer, friction/air damping, speed clamping
 
-## Current Demo Applications
+### Current Demo Applications
 - ✅ **test.py**: Framework validation and basic systems test
 - ✅ **appv2.py**: Platformer showcase demonstrating aether capabilities
+- ✅ **tiled_to_aether.py**: Quick TMX loader & renderer for visual debugging
+
 
 ## Next Framework Development Targets
 
 ### Short-term (Sprint 1 Continuation)
-- [ ] **VariableJumpSystem**: Hold-to-rise jump mechanics
+- [ ] **VariableJumpSystem**: Hold‑to‑rise jump mechanics
 - [ ] **WallSlideSystem**: Wall interaction and sliding
 - [ ] **WallJumpSystem**: Wall jumping mechanics
 - [ ] **DashSystem**: Impulse movement with cooldown
+- ✅ **TMX Demo Tool**: `tiled_to_aether.py` – a lightweight utility for loading and visualizing TMX maps (already added)
 
 ### Medium-term Framework Goals
 - [ ] **Aether Tilemap Service**: Tile-based level system with flags (solid/lava/energy)
